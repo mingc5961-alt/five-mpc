@@ -1,0 +1,68 @@
+{
+  "passed": true,
+  "freeze_sha": "72f199190ceeac025c5918e78b605fa7f6f02d9511f22a4b52ffddbd079475df",
+  "real_value_models": true,
+  "proposals": {
+    "time": {
+      "beta": 0.5,
+      "threshold": 0.25,
+      "training_proposals": 34277,
+      "beneficial": 2160,
+      "calibration_with_credit": 19412,
+      "learned_warning": true
+    },
+    "space": {
+      "beta": 1.0,
+      "threshold": 1.0,
+      "training_proposals": 35,
+      "beneficial": 1,
+      "calibration_with_credit": 950,
+      "learned_warning": true
+    }
+  },
+  "prefix_sha": "c6d2cd99527f3674112594bac06f22c2e257189f48367e8e446afddaaec1203a",
+  "episodes": 16,
+  "ledger": [
+    2.631899999998903,
+    1.8269000000492366,
+    161.78909999993544,
+    13.752099999994776
+  ],
+  "fixtures": {
+    "prior": [
+      0.4,
+      0.3,
+      0.3
+    ],
+    "posterior": [
+      0.1505277456862103,
+      0.015278786323059058,
+      0.8341934679907306
+    ],
+    "credit": [
+      -2.0,
+      2.0
+    ],
+    "native_wins_posterior": [
+      0.8312531743184242,
+      0.08437341284078799,
+      0.08437341284078799
+    ],
+    "warning_cap_s": 2.0,
+    "completed_laps": 2,
+    "case": "isolated paid endpoint fixture",
+    "tested": [
+      "permutation",
+      "duplicate endpoint",
+      "uncertain covariance",
+      "invalid covariance",
+      "expired endpoint",
+      "strict separation",
+      "zero evidence",
+      "zero beta",
+      "both credit signs",
+      "warning shortening",
+      "immutable arrays"
+    ]
+  }
+}

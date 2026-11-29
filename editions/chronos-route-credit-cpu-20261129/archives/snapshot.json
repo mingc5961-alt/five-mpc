@@ -1,0 +1,17 @@
+{
+  "science_files": 36,
+  "frozen_models": 19,
+  "source_commit": "3697cf3a0c895611547626e2346db113282ebdb5",
+  "all_flights": 16384,
+  "episodes": 2640,
+  "main": 1536,
+  "sensitivity": 384,
+  "closed_work_units": 11538,
+  "main_e1": 96,
+  "controlled": 24,
+  "labels": 8192,
+  "as_of": "2026-11-29T17:20:05+08:00",
+  "archive_count": 41,
+  "archive_bytes": 6483140972,
+  "archive_files": 32533
+}

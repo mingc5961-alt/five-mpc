@@ -1,0 +1,20 @@
+{
+  "physical_world_equal": true,
+  "reference_E1": {
+    "prefixes": 805,
+    "centers_equal": 0,
+    "widths_equal": 0,
+    "observations_equal": 805,
+    "life_equal": 144,
+    "life_total": 144,
+    "max_center_abs_m": 3.814697265625e-05,
+    "max_width_abs_rad": 1.668315472505566e-07
+  },
+  "ledger_exact": true,
+  "events_exact": true,
+  "probes": 9000,
+  "G_difference_Mbps": -4.577486834023148e-08,
+  "all_legacy_floats_exact": false,
+  "G1_N01": "optional, missing legacy weights; independent new pipeline enabled",
+  "production_freeze": false
+}

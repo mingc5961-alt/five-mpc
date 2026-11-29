@@ -1,0 +1,6 @@
+{
+  "episodes": 640,
+  "panels": 32,
+  "sampled_paired_states": 64,
+  "disagreements": 18
+}

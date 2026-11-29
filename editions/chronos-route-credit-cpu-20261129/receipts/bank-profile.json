@@ -1,0 +1,38 @@
+[
+  {
+    "workers": 8,
+    "sorties": 48,
+    "wall_s": 7.336572590997093,
+    "cpu_s": 55.726243197,
+    "worker_peak_KiB": 27636,
+    "rate": 6.542564583754285,
+    "written_bytes": 0
+  },
+  {
+    "workers": 16,
+    "sorties": 48,
+    "wall_s": 3.5119502259985893,
+    "cpu_s": 46.589625221,
+    "worker_peak_KiB": 27728,
+    "rate": 13.667619673155151,
+    "written_bytes": 0
+  },
+  {
+    "workers": 32,
+    "sorties": 48,
+    "wall_s": 2.394955146999564,
+    "cpu_s": 49.555046986,
+    "worker_peak_KiB": 27772,
+    "rate": 20.042128997753935,
+    "written_bytes": 0
+  },
+  {
+    "workers": 48,
+    "sorties": 48,
+    "wall_s": 1.523730927001452,
+    "cpu_s": 48.775830111,
+    "worker_peak_KiB": 29824,
+    "rate": 31.501624827199073,
+    "written_bytes": 0
+  }
+]

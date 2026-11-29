@@ -1,0 +1,37 @@
+{
+  "prior": [
+    0.4,
+    0.3,
+    0.3
+  ],
+  "posterior": [
+    0.1505277456862103,
+    0.015278786323059058,
+    0.8341934679907306
+  ],
+  "credit": [
+    -2.0,
+    2.0
+  ],
+  "native_wins_posterior": [
+    0.8312531743184242,
+    0.08437341284078799,
+    0.08437341284078799
+  ],
+  "warning_cap_s": 2.0,
+  "completed_laps": 2,
+  "case": "isolated paid endpoint fixture",
+  "tested": [
+    "permutation",
+    "duplicate endpoint",
+    "uncertain covariance",
+    "invalid covariance",
+    "expired endpoint",
+    "strict separation",
+    "zero evidence",
+    "zero beta",
+    "both credit signs",
+    "warning shortening",
+    "immutable arrays"
+  ]
+}

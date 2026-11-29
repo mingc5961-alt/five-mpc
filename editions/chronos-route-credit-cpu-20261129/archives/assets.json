@@ -1,0 +1,248 @@
+[
+  {
+    "file": "bank-flights-01.tar.zst",
+    "files": 4096,
+    "bytes": 387187327,
+    "sha256": "7c90776c54f268580f7efa97ec89c4b9df23090e7843c4c6680ba3c390155a22"
+  },
+  {
+    "file": "bank-flights-02.tar.zst",
+    "files": 4096,
+    "bytes": 387323980,
+    "sha256": "0fba71ffe3f3f4331a17fa75c650ad1ed5a5802e1bcd04c9d9227cdeb34edfdd"
+  },
+  {
+    "file": "bank-flights-03.tar.zst",
+    "files": 4096,
+    "bytes": 387175432,
+    "sha256": "344f8eecf8c54a38f8d584afcb42cb1d4d93740af494f95c4c18bd6a40fb7fb0"
+  },
+  {
+    "file": "bank-flights-04.tar.zst",
+    "files": 4096,
+    "bytes": 387229099,
+    "sha256": "3ee2f41735ecad3b0ff98c70c1f7575273c520852015b30cd4ffcb55a2613436"
+  },
+  {
+    "file": "bank-index.tar.zst",
+    "files": 4,
+    "bytes": 1668080,
+    "sha256": "1e9f7d00b91e6e19aba17c9824e812fab937c2ba110a838f98a14260ab97ea52"
+  },
+  {
+    "file": "chronos2-base.tar.zst",
+    "files": 2,
+    "bytes": 448305155,
+    "sha256": "619718ebcf0f9ec343d175dc08d8ccfdacf9ec635a904c8a71a551d803b54443"
+  },
+  {
+    "file": "chronos2-finetuned-native-tube.tar.zst",
+    "files": 6,
+    "bytes": 448393161,
+    "sha256": "b1abc89aa7840847bbc937a30651961e042f02a5921edd8812fc63955445c4cb"
+  },
+  {
+    "file": "episodes-coarse.tar.zst",
+    "files": 128,
+    "bytes": 8686104,
+    "sha256": "ddcab7a3768895b2e5d8ba9134410f0b4ca23f433efeed79260041421ea39add"
+  },
+  {
+    "file": "episodes-dev.tar.zst",
+    "files": 1024,
+    "bytes": 67421560,
+    "sha256": "60db7fef5ca372d566bb99d2656e260a60cbe1706851e41dbaed144d50742793"
+  },
+  {
+    "file": "episodes-final.tar.zst",
+    "files": 32,
+    "bytes": 2126211,
+    "sha256": "6b2348784518560644f19412b463b655b0976550bf3ec5f421895706a5a9b2de"
+  },
+  {
+    "file": "episodes-main-01.tar.zst",
+    "files": 768,
+    "bytes": 50569163,
+    "sha256": "7856851557cc6dde99a476992168b182812f667e6b8ccf127fff21a72a6d81b1"
+  },
+  {
+    "file": "episodes-main-02.tar.zst",
+    "files": 768,
+    "bytes": 50582898,
+    "sha256": "bc26897f52f8fbecba9f4abcefd069e83b6141e5a60fa34d8d1f02f2e1c23e35"
+  },
+  {
+    "file": "episodes-main-03.tar.zst",
+    "files": 768,
+    "bytes": 50602395,
+    "sha256": "a2f5cff195c76d9b0a46ca30a85c7638a67d147722e76501a977ab348bea9086"
+  },
+  {
+    "file": "episodes-main-04.tar.zst",
+    "files": 768,
+    "bytes": 50623321,
+    "sha256": "9756a7bb9fd08cf1d39f5d5d22c14dc2b10e591bd0a0fb438ae8f5cbeb717937"
+  },
+  {
+    "file": "episodes-risk.tar.zst",
+    "files": 768,
+    "bytes": 50948079,
+    "sha256": "281275cad227b11b200628e1a1452769ba60100adf10cf470a6078331742cccd"
+  },
+  {
+    "file": "episodes-risk-dev.tar.zst",
+    "files": 256,
+    "bytes": 16996631,
+    "sha256": "fc3c235b9ba55c5ee0a06009ee510fb90910d742fe1fabc0edd8ee8c16392ad3"
+  },
+  {
+    "file": "frozen-heads-and-baselines.tar.zst",
+    "files": 30,
+    "bytes": 878602,
+    "sha256": "70f30fdcf35811de182db36b69f50519f641fdbd94c62117a5d9e8cd797361e3"
+  },
+  {
+    "file": "labels.tar.zst",
+    "files": 8704,
+    "bytes": 2338762,
+    "sha256": "5198217907cbd979b2c610462f4c9f94433a85acc796eb863f2fbd96505d7d19"
+  },
+  {
+    "file": "native-and-queue.tar.zst",
+    "files": 2,
+    "bytes": 1309578,
+    "sha256": "329652b0809ec3f533661ee6e35b6f2e14c5e693b19d14fc7427e0d4aa52dadf"
+  },
+  {
+    "file": "native-prediction-cache-01.tar.zst",
+    "files": 23,
+    "bytes": 156005032,
+    "sha256": "65fc9f2a2fef02e5522b5e9b571b4391fb5227bdf6cc798da49fdc5fa7307adb"
+  },
+  {
+    "file": "native-prediction-cache-02.tar.zst",
+    "files": 20,
+    "bytes": 164085019,
+    "sha256": "1e8438f01ea499f8647c5be5790f2a96d8e622d31364cedfdbf15bf2d8c9499b"
+  },
+  {
+    "file": "native-prediction-cache-03.tar.zst",
+    "files": 18,
+    "bytes": 161309186,
+    "sha256": "348740cb2566cd6107e64b36bf577e38ac561a28d0a4eb5809edb41e38929fab"
+  },
+  {
+    "file": "native-prediction-cache-04.tar.zst",
+    "files": 21,
+    "bytes": 164109933,
+    "sha256": "916575236f485f1e85d5161fdbf934e708f5c8430d445e8db67ad8a126e720cb"
+  },
+  {
+    "file": "native-prediction-cache-05.tar.zst",
+    "files": 25,
+    "bytes": 157353577,
+    "sha256": "e8053249803cd046e25a50214694cc6ca58b679fad40eb26b876d077eb6e2939"
+  },
+  {
+    "file": "native-prediction-cache-06.tar.zst",
+    "files": 21,
+    "bytes": 154068749,
+    "sha256": "5da77b84174fa2b57befaac850bceb6f9ea0b73362fc62083f404d4183d8d8f9"
+  },
+  {
+    "file": "native-prediction-cache-07.tar.zst",
+    "files": 19,
+    "bytes": 161761042,
+    "sha256": "4aae12bd44952b66387f985c4f759c1ff3d7b4f00caa6e91c123e687395b3ea4"
+  },
+  {
+    "file": "native-prediction-cache-08.tar.zst",
+    "files": 20,
+    "bytes": 162137810,
+    "sha256": "77178fb23a66a336a8ff3ccd714271e8b92b12e5266b83578b20175122c1e9e8"
+  },
+  {
+    "file": "native-prediction-cache-09.tar.zst",
+    "files": 19,
+    "bytes": 159048498,
+    "sha256": "530be739a181a62a6ad30147ca0579583144a6dada13786ce2baff3af6d2501c"
+  },
+  {
+    "file": "native-prediction-cache-10.tar.zst",
+    "files": 7,
+    "bytes": 66048175,
+    "sha256": "d650e5e40774ab566c6bb2aa7d598be70ecec6456dfb1485ba7de99389872e2c"
+  },
+  {
+    "file": "panels-01.tar.zst",
+    "files": 76,
+    "bytes": 267845651,
+    "sha256": "1f49ec6ec4cd59d0b10fe8c1931a130dacc136f54cb6103b5607d24113decbd7"
+  },
+  {
+    "file": "panels-02.tar.zst",
+    "files": 78,
+    "bytes": 267724801,
+    "sha256": "c9e83e8c519fa9a816cc6ef38110787550126e1475cb50d8da0d4b1b1cb87323"
+  },
+  {
+    "file": "panels-03.tar.zst",
+    "files": 78,
+    "bytes": 267022078,
+    "sha256": "b2dfdaf105ef91e6b009480705b429cfb1cd89b7c1501a3cbd52f3746d1866dd"
+  },
+  {
+    "file": "panels-04.tar.zst",
+    "files": 78,
+    "bytes": 268223017,
+    "sha256": "51149d6fbfc986f152f93ae447f0d11d1689eba58f633ec63b96a0b5a54d8caa"
+  },
+  {
+    "file": "panels-05.tar.zst",
+    "files": 78,
+    "bytes": 267889373,
+    "sha256": "bf59a66351b68dba7e21da2010f857f983b89cf6c23d180e8063c33f2f7305b8"
+  },
+  {
+    "file": "panels-06.tar.zst",
+    "files": 78,
+    "bytes": 267676212,
+    "sha256": "a7a081709a59cbe7fef036ab79f982a92bd87494c320b41aeb6ae170d7caec10"
+  },
+  {
+    "file": "panels-07.tar.zst",
+    "files": 78,
+    "bytes": 270853968,
+    "sha256": "8d36c971f3044b6ec5f956b8cb4ac3f6e6a7dd27f6c3015c809dacbca11cee0a"
+  },
+  {
+    "file": "panels-08.tar.zst",
+    "files": 18,
+    "bytes": 63968946,
+    "sha256": "ec1a0c290288d117ed6a15d526216319efb66fc03719298117ea4633762808e8"
+  },
+  {
+    "file": "prefixes-01.tar.zst",
+    "files": 784,
+    "bytes": 139104684,
+    "sha256": "00ad53a2e614b9bb45f116b2fd475697e99e012d8d8af7b8bb5861c369988c38"
+  },
+  {
+    "file": "prefixes-02.tar.zst",
+    "files": 59,
+    "bytes": 13022869,
+    "sha256": "1d97803719e00752b530d336ca8c5ae37bd9c1db0b132756aadfac1e13acd498"
+  },
+  {
+    "file": "runtime-and-reference.tar.zst",
+    "files": 64,
+    "bytes": 1256656,
+    "sha256": "4ad0886acac8f181bd609b728f5e15a57bafaa2ed2ba0a89fdddc3b893d47039"
+  },
+  {
+    "file": "scores.tar.zst",
+    "files": 459,
+    "bytes": 82260158,
+    "sha256": "fba5705e25ca4d919105c18ec9f3d394efa4aa1f0f0765397c91ee0cf134ce21"
+  }
+]

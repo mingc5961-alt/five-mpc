@@ -1,0 +1,1242 @@
+[
+  {
+    "split": "fit",
+    "logical_pair": 0,
+    "candidate_seed": 750000,
+    "instances": [
+      "R16",
+      "M8"
+    ],
+    "status": "development allocation"
+  },
+  {
+    "split": "fit",
+    "logical_pair": 1,
+    "candidate_seed": 750001,
+    "instances": [
+      "R16",
+      "M8"
+    ],
+    "status": "development allocation"
+  },
+  {
+    "split": "fit",
+    "logical_pair": 2,
+    "candidate_seed": 750002,
+    "instances": [
+      "R16",
+      "M8"
+    ],
+    "status": "development allocation"
+  },
+  {
+    "split": "fit",
+    "logical_pair": 3,
+    "candidate_seed": 750003,
+    "instances": [
+      "R16",
+      "M8"
+    ],
+    "status": "development allocation"
+  },
+  {
+    "split": "fit",
+    "logical_pair": 4,
+    "candidate_seed": 750004,
+    "instances": [
+      "R16",
+      "M8"
+    ],
+    "status": "development allocation"
+  },
+  {
+    "split": "fit",
+    "logical_pair": 5,
+    "candidate_seed": 750005,
+    "instances": [
+      "R16",
+      "M8"
+    ],
+    "status": "development allocation"
+  },
+  {
+    "split": "fit",
+    "logical_pair": 6,
+    "candidate_seed": 750006,
+    "instances": [
+      "R16",
+      "M8"
+    ],
+    "status": "development allocation"
+  },
+  {
+    "split": "fit",
+    "logical_pair": 7,
+    "candidate_seed": 750007,
+    "instances": [
+      "R16",
+      "M8"
+    ],
+    "status": "development allocation"
+  },
+  {
+    "split": "fit",
+    "logical_pair": 8,
+    "candidate_seed": 750008,
+    "instances": [
+      "R16",
+      "M8"
+    ],
+    "status": "development allocation"
+  },
+  {
+    "split": "fit",
+    "logical_pair": 9,
+    "candidate_seed": 750009,
+    "instances": [
+      "R16",
+      "M8"
+    ],
+    "status": "development allocation"
+  },
+  {
+    "split": "fit",
+    "logical_pair": 10,
+    "candidate_seed": 750010,
+    "instances": [
+      "R16",
+      "M8"
+    ],
+    "status": "development allocation"
+  },
+  {
+    "split": "fit",
+    "logical_pair": 11,
+    "candidate_seed": 750011,
+    "instances": [
+      "R16",
+      "M8"
+    ],
+    "status": "development allocation"
+  },
+  {
+    "split": "fit",
+    "logical_pair": 12,
+    "candidate_seed": 750012,
+    "instances": [
+      "R16",
+      "M8"
+    ],
+    "status": "development allocation"
+  },
+  {
+    "split": "fit",
+    "logical_pair": 13,
+    "candidate_seed": 750013,
+    "instances": [
+      "R16",
+      "M8"
+    ],
+    "status": "development allocation"
+  },
+  {
+    "split": "fit",
+    "logical_pair": 14,
+    "candidate_seed": 750014,
+    "instances": [
+      "R16",
+      "M8"
+    ],
+    "status": "development allocation"
+  },
+  {
+    "split": "fit",
+    "logical_pair": 15,
+    "candidate_seed": 750015,
+    "instances": [
+      "R16",
+      "M8"
+    ],
+    "status": "development allocation"
+  },
+  {
+    "split": "fit",
+    "logical_pair": 16,
+    "candidate_seed": 750016,
+    "instances": [
+      "R16",
+      "M8"
+    ],
+    "status": "development allocation"
+  },
+  {
+    "split": "fit",
+    "logical_pair": 17,
+    "candidate_seed": 750017,
+    "instances": [
+      "R16",
+      "M8"
+    ],
+    "status": "development allocation"
+  },
+  {
+    "split": "fit",
+    "logical_pair": 18,
+    "candidate_seed": 750018,
+    "instances": [
+      "R16",
+      "M8"
+    ],
+    "status": "development allocation"
+  },
+  {
+    "split": "fit",
+    "logical_pair": 19,
+    "candidate_seed": 750019,
+    "instances": [
+      "R16",
+      "M8"
+    ],
+    "status": "development allocation"
+  },
+  {
+    "split": "fit",
+    "logical_pair": 20,
+    "candidate_seed": 750020,
+    "instances": [
+      "R16",
+      "M8"
+    ],
+    "status": "development allocation"
+  },
+  {
+    "split": "fit",
+    "logical_pair": 21,
+    "candidate_seed": 750021,
+    "instances": [
+      "R16",
+      "M8"
+    ],
+    "status": "development allocation"
+  },
+  {
+    "split": "fit",
+    "logical_pair": 22,
+    "candidate_seed": 750022,
+    "instances": [
+      "R16",
+      "M8"
+    ],
+    "status": "development allocation"
+  },
+  {
+    "split": "fit",
+    "logical_pair": 23,
+    "candidate_seed": 750023,
+    "instances": [
+      "R16",
+      "M8"
+    ],
+    "status": "development allocation"
+  },
+  {
+    "split": "fit",
+    "logical_pair": 24,
+    "candidate_seed": 750024,
+    "instances": [
+      "R16",
+      "M8"
+    ],
+    "status": "development allocation"
+  },
+  {
+    "split": "fit",
+    "logical_pair": 25,
+    "candidate_seed": 750025,
+    "instances": [
+      "R16",
+      "M8"
+    ],
+    "status": "development allocation"
+  },
+  {
+    "split": "fit",
+    "logical_pair": 26,
+    "candidate_seed": 750026,
+    "instances": [
+      "R16",
+      "M8"
+    ],
+    "status": "development allocation"
+  },
+  {
+    "split": "fit",
+    "logical_pair": 27,
+    "candidate_seed": 750027,
+    "instances": [
+      "R16",
+      "M8"
+    ],
+    "status": "development allocation"
+  },
+  {
+    "split": "fit",
+    "logical_pair": 28,
+    "candidate_seed": 750028,
+    "instances": [
+      "R16",
+      "M8"
+    ],
+    "status": "development allocation"
+  },
+  {
+    "split": "fit",
+    "logical_pair": 29,
+    "candidate_seed": 750029,
+    "instances": [
+      "R16",
+      "M8"
+    ],
+    "status": "development allocation"
+  },
+  {
+    "split": "fit",
+    "logical_pair": 30,
+    "candidate_seed": 750030,
+    "instances": [
+      "R16",
+      "M8"
+    ],
+    "status": "development allocation"
+  },
+  {
+    "split": "fit",
+    "logical_pair": 31,
+    "candidate_seed": 750031,
+    "instances": [
+      "R16",
+      "M8"
+    ],
+    "status": "development allocation"
+  },
+  {
+    "split": "cal",
+    "logical_pair": 0,
+    "candidate_seed": 760000,
+    "instances": [
+      "R16",
+      "M8"
+    ],
+    "status": "development allocation"
+  },
+  {
+    "split": "cal",
+    "logical_pair": 1,
+    "candidate_seed": 760001,
+    "instances": [
+      "R16",
+      "M8"
+    ],
+    "status": "development allocation"
+  },
+  {
+    "split": "cal",
+    "logical_pair": 2,
+    "candidate_seed": 760002,
+    "instances": [
+      "R16",
+      "M8"
+    ],
+    "status": "development allocation"
+  },
+  {
+    "split": "cal",
+    "logical_pair": 3,
+    "candidate_seed": 760003,
+    "instances": [
+      "R16",
+      "M8"
+    ],
+    "status": "development allocation"
+  },
+  {
+    "split": "cal",
+    "logical_pair": 4,
+    "candidate_seed": 760004,
+    "instances": [
+      "R16",
+      "M8"
+    ],
+    "status": "development allocation"
+  },
+  {
+    "split": "cal",
+    "logical_pair": 5,
+    "candidate_seed": 760005,
+    "instances": [
+      "R16",
+      "M8"
+    ],
+    "status": "development allocation"
+  },
+  {
+    "split": "cal",
+    "logical_pair": 6,
+    "candidate_seed": 760006,
+    "instances": [
+      "R16",
+      "M8"
+    ],
+    "status": "development allocation"
+  },
+  {
+    "split": "cal",
+    "logical_pair": 7,
+    "candidate_seed": 760007,
+    "instances": [
+      "R16",
+      "M8"
+    ],
+    "status": "development allocation"
+  },
+  {
+    "split": "cal",
+    "logical_pair": 8,
+    "candidate_seed": 760008,
+    "instances": [
+      "R16",
+      "M8"
+    ],
+    "status": "development allocation"
+  },
+  {
+    "split": "cal",
+    "logical_pair": 9,
+    "candidate_seed": 760009,
+    "instances": [
+      "R16",
+      "M8"
+    ],
+    "status": "development allocation"
+  },
+  {
+    "split": "cal",
+    "logical_pair": 10,
+    "candidate_seed": 760010,
+    "instances": [
+      "R16",
+      "M8"
+    ],
+    "status": "development allocation"
+  },
+  {
+    "split": "cal",
+    "logical_pair": 11,
+    "candidate_seed": 760011,
+    "instances": [
+      "R16",
+      "M8"
+    ],
+    "status": "development allocation"
+  },
+  {
+    "split": "cal",
+    "logical_pair": 12,
+    "candidate_seed": 760012,
+    "instances": [
+      "R16",
+      "M8"
+    ],
+    "status": "development allocation"
+  },
+  {
+    "split": "cal",
+    "logical_pair": 13,
+    "candidate_seed": 760013,
+    "instances": [
+      "R16",
+      "M8"
+    ],
+    "status": "development allocation"
+  },
+  {
+    "split": "cal",
+    "logical_pair": 14,
+    "candidate_seed": 760014,
+    "instances": [
+      "R16",
+      "M8"
+    ],
+    "status": "development allocation"
+  },
+  {
+    "split": "cal",
+    "logical_pair": 15,
+    "candidate_seed": 760015,
+    "instances": [
+      "R16",
+      "M8"
+    ],
+    "status": "development allocation"
+  },
+  {
+    "split": "dev",
+    "logical_pair": 0,
+    "candidate_seed": 780000,
+    "instances": [
+      "R16",
+      "M8"
+    ],
+    "status": "development allocation"
+  },
+  {
+    "split": "dev",
+    "logical_pair": 1,
+    "candidate_seed": 780001,
+    "instances": [
+      "R16",
+      "M8"
+    ],
+    "status": "development allocation"
+  },
+  {
+    "split": "dev",
+    "logical_pair": 2,
+    "candidate_seed": 780002,
+    "instances": [
+      "R16",
+      "M8"
+    ],
+    "status": "development allocation"
+  },
+  {
+    "split": "dev",
+    "logical_pair": 3,
+    "candidate_seed": 780003,
+    "instances": [
+      "R16",
+      "M8"
+    ],
+    "status": "development allocation"
+  },
+  {
+    "split": "dev",
+    "logical_pair": 4,
+    "candidate_seed": 780004,
+    "instances": [
+      "R16",
+      "M8"
+    ],
+    "status": "development allocation"
+  },
+  {
+    "split": "dev",
+    "logical_pair": 5,
+    "candidate_seed": 780005,
+    "instances": [
+      "R16",
+      "M8"
+    ],
+    "status": "development allocation"
+  },
+  {
+    "split": "dev",
+    "logical_pair": 6,
+    "candidate_seed": 780006,
+    "instances": [
+      "R16",
+      "M8"
+    ],
+    "status": "development allocation"
+  },
+  {
+    "split": "dev",
+    "logical_pair": 7,
+    "candidate_seed": 780007,
+    "instances": [
+      "R16",
+      "M8"
+    ],
+    "status": "development allocation"
+  },
+  {
+    "split": "dev",
+    "logical_pair": 8,
+    "candidate_seed": 780008,
+    "instances": [
+      "R16",
+      "M8"
+    ],
+    "status": "development allocation"
+  },
+  {
+    "split": "dev",
+    "logical_pair": 9,
+    "candidate_seed": 780009,
+    "instances": [
+      "R16",
+      "M8"
+    ],
+    "status": "development allocation"
+  },
+  {
+    "split": "dev",
+    "logical_pair": 10,
+    "candidate_seed": 780010,
+    "instances": [
+      "R16",
+      "M8"
+    ],
+    "status": "development allocation"
+  },
+  {
+    "split": "dev",
+    "logical_pair": 11,
+    "candidate_seed": 780011,
+    "instances": [
+      "R16",
+      "M8"
+    ],
+    "status": "development allocation"
+  },
+  {
+    "split": "dev",
+    "logical_pair": 12,
+    "candidate_seed": 780012,
+    "instances": [
+      "R16",
+      "M8"
+    ],
+    "status": "development allocation"
+  },
+  {
+    "split": "dev",
+    "logical_pair": 13,
+    "candidate_seed": 780013,
+    "instances": [
+      "R16",
+      "M8"
+    ],
+    "status": "development allocation"
+  },
+  {
+    "split": "dev",
+    "logical_pair": 14,
+    "candidate_seed": 780014,
+    "instances": [
+      "R16",
+      "M8"
+    ],
+    "status": "development allocation"
+  },
+  {
+    "split": "dev",
+    "logical_pair": 15,
+    "candidate_seed": 780015,
+    "instances": [
+      "R16",
+      "M8"
+    ],
+    "status": "development allocation"
+  },
+  {
+    "split": "confirm",
+    "logical_pair": 0,
+    "candidate_seed": 790000,
+    "instances": [
+      "R16",
+      "M8"
+    ],
+    "status": "pending family and physical freeze"
+  },
+  {
+    "split": "confirm",
+    "logical_pair": 1,
+    "candidate_seed": 790001,
+    "instances": [
+      "R16",
+      "M8"
+    ],
+    "status": "pending family and physical freeze"
+  },
+  {
+    "split": "confirm",
+    "logical_pair": 2,
+    "candidate_seed": 790002,
+    "instances": [
+      "R16",
+      "M8"
+    ],
+    "status": "pending family and physical freeze"
+  },
+  {
+    "split": "confirm",
+    "logical_pair": 3,
+    "candidate_seed": 790003,
+    "instances": [
+      "R16",
+      "M8"
+    ],
+    "status": "pending family and physical freeze"
+  },
+  {
+    "split": "confirm",
+    "logical_pair": 4,
+    "candidate_seed": 790004,
+    "instances": [
+      "R16",
+      "M8"
+    ],
+    "status": "pending family and physical freeze"
+  },
+  {
+    "split": "confirm",
+    "logical_pair": 5,
+    "candidate_seed": 790005,
+    "instances": [
+      "R16",
+      "M8"
+    ],
+    "status": "pending family and physical freeze"
+  },
+  {
+    "split": "confirm",
+    "logical_pair": 6,
+    "candidate_seed": 790006,
+    "instances": [
+      "R16",
+      "M8"
+    ],
+    "status": "pending family and physical freeze"
+  },
+  {
+    "split": "confirm",
+    "logical_pair": 7,
+    "candidate_seed": 790007,
+    "instances": [
+      "R16",
+      "M8"
+    ],
+    "status": "pending family and physical freeze"
+  },
+  {
+    "split": "confirm",
+    "logical_pair": 8,
+    "candidate_seed": 790008,
+    "instances": [
+      "R16",
+      "M8"
+    ],
+    "status": "pending family and physical freeze"
+  },
+  {
+    "split": "confirm",
+    "logical_pair": 9,
+    "candidate_seed": 790009,
+    "instances": [
+      "R16",
+      "M8"
+    ],
+    "status": "pending family and physical freeze"
+  },
+  {
+    "split": "confirm",
+    "logical_pair": 10,
+    "candidate_seed": 790010,
+    "instances": [
+      "R16",
+      "M8"
+    ],
+    "status": "pending family and physical freeze"
+  },
+  {
+    "split": "confirm",
+    "logical_pair": 11,
+    "candidate_seed": 790011,
+    "instances": [
+      "R16",
+      "M8"
+    ],
+    "status": "pending family and physical freeze"
+  },
+  {
+    "split": "confirm",
+    "logical_pair": 12,
+    "candidate_seed": 790012,
+    "instances": [
+      "R16",
+      "M8"
+    ],
+    "status": "pending family and physical freeze"
+  },
+  {
+    "split": "confirm",
+    "logical_pair": 13,
+    "candidate_seed": 790013,
+    "instances": [
+      "R16",
+      "M8"
+    ],
+    "status": "pending family and physical freeze"
+  },
+  {
+    "split": "confirm",
+    "logical_pair": 14,
+    "candidate_seed": 790014,
+    "instances": [
+      "R16",
+      "M8"
+    ],
+    "status": "pending family and physical freeze"
+  },
+  {
+    "split": "confirm",
+    "logical_pair": 15,
+    "candidate_seed": 790015,
+    "instances": [
+      "R16",
+      "M8"
+    ],
+    "status": "pending family and physical freeze"
+  },
+  {
+    "split": "confirm",
+    "logical_pair": 16,
+    "candidate_seed": 790016,
+    "instances": [
+      "R16",
+      "M8"
+    ],
+    "status": "pending family and physical freeze"
+  },
+  {
+    "split": "confirm",
+    "logical_pair": 17,
+    "candidate_seed": 790017,
+    "instances": [
+      "R16",
+      "M8"
+    ],
+    "status": "pending family and physical freeze"
+  },
+  {
+    "split": "confirm",
+    "logical_pair": 18,
+    "candidate_seed": 790018,
+    "instances": [
+      "R16",
+      "M8"
+    ],
+    "status": "pending family and physical freeze"
+  },
+  {
+    "split": "confirm",
+    "logical_pair": 19,
+    "candidate_seed": 790019,
+    "instances": [
+      "R16",
+      "M8"
+    ],
+    "status": "pending family and physical freeze"
+  },
+  {
+    "split": "confirm",
+    "logical_pair": 20,
+    "candidate_seed": 790020,
+    "instances": [
+      "R16",
+      "M8"
+    ],
+    "status": "pending family and physical freeze"
+  },
+  {
+    "split": "confirm",
+    "logical_pair": 21,
+    "candidate_seed": 790021,
+    "instances": [
+      "R16",
+      "M8"
+    ],
+    "status": "pending family and physical freeze"
+  },
+  {
+    "split": "confirm",
+    "logical_pair": 22,
+    "candidate_seed": 790022,
+    "instances": [
+      "R16",
+      "M8"
+    ],
+    "status": "pending family and physical freeze"
+  },
+  {
+    "split": "confirm",
+    "logical_pair": 23,
+    "candidate_seed": 790023,
+    "instances": [
+      "R16",
+      "M8"
+    ],
+    "status": "pending family and physical freeze"
+  },
+  {
+    "split": "confirm",
+    "logical_pair": 24,
+    "candidate_seed": 790024,
+    "instances": [
+      "R16",
+      "M8"
+    ],
+    "status": "pending family and physical freeze"
+  },
+  {
+    "split": "confirm",
+    "logical_pair": 25,
+    "candidate_seed": 790025,
+    "instances": [
+      "R16",
+      "M8"
+    ],
+    "status": "pending family and physical freeze"
+  },
+  {
+    "split": "confirm",
+    "logical_pair": 26,
+    "candidate_seed": 790026,
+    "instances": [
+      "R16",
+      "M8"
+    ],
+    "status": "pending family and physical freeze"
+  },
+  {
+    "split": "confirm",
+    "logical_pair": 27,
+    "candidate_seed": 790027,
+    "instances": [
+      "R16",
+      "M8"
+    ],
+    "status": "pending family and physical freeze"
+  },
+  {
+    "split": "confirm",
+    "logical_pair": 28,
+    "candidate_seed": 790028,
+    "instances": [
+      "R16",
+      "M8"
+    ],
+    "status": "pending family and physical freeze"
+  },
+  {
+    "split": "confirm",
+    "logical_pair": 29,
+    "candidate_seed": 790029,
+    "instances": [
+      "R16",
+      "M8"
+    ],
+    "status": "pending family and physical freeze"
+  },
+  {
+    "split": "confirm",
+    "logical_pair": 30,
+    "candidate_seed": 790030,
+    "instances": [
+      "R16",
+      "M8"
+    ],
+    "status": "pending family and physical freeze"
+  },
+  {
+    "split": "confirm",
+    "logical_pair": 31,
+    "candidate_seed": 790031,
+    "instances": [
+      "R16",
+      "M8"
+    ],
+    "status": "pending family and physical freeze"
+  },
+  {
+    "split": "confirm",
+    "logical_pair": 32,
+    "candidate_seed": 790032,
+    "instances": [
+      "R16",
+      "M8"
+    ],
+    "status": "pending family and physical freeze"
+  },
+  {
+    "split": "confirm",
+    "logical_pair": 33,
+    "candidate_seed": 790033,
+    "instances": [
+      "R16",
+      "M8"
+    ],
+    "status": "pending family and physical freeze"
+  },
+  {
+    "split": "confirm",
+    "logical_pair": 34,
+    "candidate_seed": 790034,
+    "instances": [
+      "R16",
+      "M8"
+    ],
+    "status": "pending family and physical freeze"
+  },
+  {
+    "split": "confirm",
+    "logical_pair": 35,
+    "candidate_seed": 790035,
+    "instances": [
+      "R16",
+      "M8"
+    ],
+    "status": "pending family and physical freeze"
+  },
+  {
+    "split": "confirm",
+    "logical_pair": 36,
+    "candidate_seed": 790036,
+    "instances": [
+      "R16",
+      "M8"
+    ],
+    "status": "pending family and physical freeze"
+  },
+  {
+    "split": "confirm",
+    "logical_pair": 37,
+    "candidate_seed": 790037,
+    "instances": [
+      "R16",
+      "M8"
+    ],
+    "status": "pending family and physical freeze"
+  },
+  {
+    "split": "confirm",
+    "logical_pair": 38,
+    "candidate_seed": 790038,
+    "instances": [
+      "R16",
+      "M8"
+    ],
+    "status": "pending family and physical freeze"
+  },
+  {
+    "split": "confirm",
+    "logical_pair": 39,
+    "candidate_seed": 790039,
+    "instances": [
+      "R16",
+      "M8"
+    ],
+    "status": "pending family and physical freeze"
+  },
+  {
+    "split": "confirm",
+    "logical_pair": 40,
+    "candidate_seed": 790040,
+    "instances": [
+      "R16",
+      "M8"
+    ],
+    "status": "pending family and physical freeze"
+  },
+  {
+    "split": "confirm",
+    "logical_pair": 41,
+    "candidate_seed": 790041,
+    "instances": [
+      "R16",
+      "M8"
+    ],
+    "status": "pending family and physical freeze"
+  },
+  {
+    "split": "confirm",
+    "logical_pair": 42,
+    "candidate_seed": 790042,
+    "instances": [
+      "R16",
+      "M8"
+    ],
+    "status": "pending family and physical freeze"
+  },
+  {
+    "split": "confirm",
+    "logical_pair": 43,
+    "candidate_seed": 790043,
+    "instances": [
+      "R16",
+      "M8"
+    ],
+    "status": "pending family and physical freeze"
+  },
+  {
+    "split": "confirm",
+    "logical_pair": 44,
+    "candidate_seed": 790044,
+    "instances": [
+      "R16",
+      "M8"
+    ],
+    "status": "pending family and physical freeze"
+  },
+  {
+    "split": "confirm",
+    "logical_pair": 45,
+    "candidate_seed": 790045,
+    "instances": [
+      "R16",
+      "M8"
+    ],
+    "status": "pending family and physical freeze"
+  },
+  {
+    "split": "confirm",
+    "logical_pair": 46,
+    "candidate_seed": 790046,
+    "instances": [
+      "R16",
+      "M8"
+    ],
+    "status": "pending family and physical freeze"
+  },
+  {
+    "split": "confirm",
+    "logical_pair": 47,
+    "candidate_seed": 790047,
+    "instances": [
+      "R16",
+      "M8"
+    ],
+    "status": "pending family and physical freeze"
+  },
+  {
+    "split": "controlled",
+    "logical_pair": 0,
+    "candidate_seed": 800000,
+    "instances": [
+      "constant",
+      "variable"
+    ],
+    "status": "pending family and physical freeze"
+  },
+  {
+    "split": "controlled",
+    "logical_pair": 1,
+    "candidate_seed": 800001,
+    "instances": [
+      "constant",
+      "variable"
+    ],
+    "status": "pending family and physical freeze"
+  },
+  {
+    "split": "controlled",
+    "logical_pair": 2,
+    "candidate_seed": 800002,
+    "instances": [
+      "constant",
+      "variable"
+    ],
+    "status": "pending family and physical freeze"
+  },
+  {
+    "split": "controlled",
+    "logical_pair": 3,
+    "candidate_seed": 800003,
+    "instances": [
+      "constant",
+      "variable"
+    ],
+    "status": "pending family and physical freeze"
+  },
+  {
+    "split": "controlled",
+    "logical_pair": 4,
+    "candidate_seed": 800004,
+    "instances": [
+      "constant",
+      "variable"
+    ],
+    "status": "pending family and physical freeze"
+  },
+  {
+    "split": "controlled",
+    "logical_pair": 5,
+    "candidate_seed": 800005,
+    "instances": [
+      "constant",
+      "variable"
+    ],
+    "status": "pending family and physical freeze"
+  },
+  {
+    "split": "controlled",
+    "logical_pair": 6,
+    "candidate_seed": 800006,
+    "instances": [
+      "constant",
+      "variable"
+    ],
+    "status": "pending family and physical freeze"
+  },
+  {
+    "split": "controlled",
+    "logical_pair": 7,
+    "candidate_seed": 800007,
+    "instances": [
+      "constant",
+      "variable"
+    ],
+    "status": "pending family and physical freeze"
+  },
+  {
+    "split": "controlled",
+    "logical_pair": 8,
+    "candidate_seed": 800008,
+    "instances": [
+      "constant",
+      "variable"
+    ],
+    "status": "pending family and physical freeze"
+  },
+  {
+    "split": "controlled",
+    "logical_pair": 9,
+    "candidate_seed": 800009,
+    "instances": [
+      "constant",
+      "variable"
+    ],
+    "status": "pending family and physical freeze"
+  },
+  {
+    "split": "controlled",
+    "logical_pair": 10,
+    "candidate_seed": 800010,
+    "instances": [
+      "constant",
+      "variable"
+    ],
+    "status": "pending family and physical freeze"
+  },
+  {
+    "split": "controlled",
+    "logical_pair": 11,
+    "candidate_seed": 800011,
+    "instances": [
+      "constant",
+      "variable"
+    ],
+    "status": "pending family and physical freeze"
+  }
+]

@@ -1,0 +1,15 @@
+{
+  "worlds": 64,
+  "states": 512,
+  "branches": 8192,
+  "arms": [
+    "A",
+    "AW",
+    "E",
+    "EP",
+    "EW",
+    "EPW",
+    "T-EW",
+    "T-EPW"
+  ]
+}

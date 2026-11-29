@@ -1,0 +1,73 @@
+{
+  "at": "2026-11-29T10:00:15+08:00",
+  "phase": "confirmation-e2",
+  "live_queue": {
+    "as_of": "2026-11-29T10:00:13+08:00",
+    "registered_work_units": 11538,
+    "work_unit_states": {
+      "completed": 10064,
+      "queued": 1426,
+      "running": 48
+    },
+    "groups": {
+      "E1 受控面板": {
+        "completed": 24
+      },
+      "E1 正式面板": {
+        "completed": 96
+      },
+      "E2 开发闭环": {
+        "completed": 640
+      },
+      "E2 敏感性闭环": {
+        "completed": 88,
+        "queued": 288,
+        "running": 8
+      },
+      "E2 正式闭环": {
+        "completed": 359,
+        "queued": 1137,
+        "running": 40
+      },
+      "E2 表示消融闭环": {
+        "completed": 64
+      },
+      "VALUE 训练候选分支": {
+        "completed": 8192
+      },
+      "付费前缀生成": {
+        "completed": 128
+      },
+      "同状态开发诊断": {
+        "completed": 64
+      },
+      "外库与本机回放": {
+        "completed": 281
+      },
+      "外库扩容": {
+        "completed": 2
+      },
+      "实验目录": {
+        "completed": 18,
+        "conditional-not-run": 5,
+        "queued": 5,
+        "running": 8
+      },
+      "工程验收": {
+        "completed": 8
+      },
+      "拟合、冻结与汇总": {
+        "completed": 6,
+        "queued": 1
+      },
+      "正式前缀生成": {
+        "completed": 96
+      },
+      "生产验收闭环": {
+        "completed": 16
+      }
+    }
+  },
+  "memory_bytes": 24960577536,
+  "cpu_cores": 47.79
+}

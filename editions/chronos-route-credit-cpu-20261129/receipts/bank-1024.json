@@ -1,0 +1,14 @@
+{
+  "workers": 48,
+  "sorties": 1024,
+  "wall_s": 19.913558041000215,
+  "cpu_s": 914.317532654,
+  "worker_peak_KiB": 27816,
+  "rate": 51.422252009996235,
+  "written_bytes": 110735360,
+  "regular": 768,
+  "random": 256,
+  "regular_templates": 384,
+  "max_windows": 82944,
+  "manifest_sha": "da664172279132a649545fe3a9d703e37494fb554eea2a2ce52960b768f744ab"
+}

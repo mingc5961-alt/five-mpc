@@ -1,5 +1,7 @@
 # RouteClock / FIVE-MPC 实验与结果
 
+**[2026-11-29 · Chronos 双路径 CPU 实验](editions/chronos-route-credit-cpu-20261129/)** · [最终主表](editions/chronos-route-credit-cpu-20261129/report/E2-14-methods.csv) · [模型权重与逐场结果分包](https://github.com/mingc5961-alt/five-mpc/releases/tag/chronos-route-credit-cpu-20261129)
+
 **[Chronos-849 路线记忆与同费调度确认实验（2026-11-28）](editions/chronos-route-849-20261128/)** · 48 个新物理世界，1,296 次正式闭环。[实验报告](editions/chronos-route-849-20261128/REPORT.md) · [逐世界数据](editions/chronos-route-849-20261128/world_scores.csv) · [原始账本与回执下载](https://github.com/mingc5961-alt/five-mpc/releases/tag/chronos-route-849-20261128)
 
 **[G1 服务器实验布置与结果（2026-11-28）](editions/g1-icc-server-20261128/)** · 3,856 场主闭环、656 场倍率扩展、160 场实飞轨迹通信回放。[随机航迹与 AoI-DQN 吞吐对照](editions/g1-icc-server-20261128/report/random-flight-results.txt) · [逐世界确认结果](editions/g1-icc-server-20261128/results/paired_linux_v2/confirmation/world_scores.csv)

@@ -1,0 +1,10 @@
+{
+  "prefixes": 805,
+  "centers_equal": 0,
+  "widths_equal": 0,
+  "observations_equal": 805,
+  "life_equal": 144,
+  "life_total": 144,
+  "max_center_abs_m": 3.814697265625e-05,
+  "max_width_abs_rad": 1.668315472505566e-07
+}

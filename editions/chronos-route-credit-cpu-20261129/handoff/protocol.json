@@ -1,0 +1,287 @@
+{
+  "protocol": "chronos_route_credit_cpu_v3",
+  "status": "implementation_spec_not_experiment_results",
+  "base": {
+    "published_commit": "3697cf3a0c895611547626e2346db113282ebdb5",
+    "runtime_commit": "17e8144df322ef6f54cd52d399fb6a3460881535",
+    "device": "cpu",
+    "precision": "float32",
+    "chronos_seed": 7,
+    "calendar_sha256": "2f55c7e415f074bcdce383830d90f9d1f2f36e58ba3adf76ca6c7094929bc32c"
+  },
+  "scene": {
+    "users": 16,
+    "simulation_seconds": 180,
+    "init_paid": 16,
+    "selectable": 833,
+    "paid_total": 849,
+    "fix_microseconds": 3100,
+    "paid_airtime_seconds": 2.6319,
+    "probes_per_user": 9000,
+    "common_service_multiplier": 0.75,
+    "composition_order": [
+      "stable_tempo",
+      "global_speed",
+      "segment_speed",
+      "segment_speed_stops",
+      "deviation_rejoin",
+      "random_target"
+    ],
+    "cohorts": {
+      "R16": [
+        2,
+        4,
+        4,
+        4,
+        2,
+        0
+      ],
+      "M8": [
+        1,
+        2,
+        2,
+        2,
+        1,
+        8
+      ]
+    }
+  },
+  "splits": {
+    "regression_world": 1400,
+    "legacy_confirmation_regression": [
+      6000,
+      6047
+    ],
+    "fit_pairs_planned": 32,
+    "calibration_pairs_planned": 16,
+    "development_pairs_planned": 16,
+    "new_confirmation_seed_pairs": 48,
+    "controlled_lap_e1_pairs": 12,
+    "requires_server_collision_and_family_check": true
+  },
+  "bank": {
+    "nested_flights": [
+      1024,
+      4096,
+      16384
+    ],
+    "main_regular_templates": 384,
+    "sorties_per_template": 32,
+    "main_random_sorties": 4096,
+    "expanded_flights_if_triggered": 32768,
+    "nested_draws_development": 3,
+    "anchor_stride_seconds": 2,
+    "upper_windows_per_180s_flight_at_10s_prefix_and_10s_future": 81,
+    "coarse_candidates_initial": 64,
+    "top_k_main": 8,
+    "top_k_sensitivity": [
+      4,
+      8,
+      16
+    ],
+    "nonindependent_unit": "windows"
+  },
+  "e1": {
+    "arms": [
+      "A",
+      "AW",
+      "E",
+      "EP",
+      "EW",
+      "EPW"
+    ],
+    "temporal": [
+      "T-E",
+      "T-EP",
+      "T-EW",
+      "T-EPW"
+    ],
+    "legacy": [
+      "C-native",
+      "GEO",
+      "C-cal",
+      "TIME",
+      "ROUTE",
+      "SHUFFLE"
+    ],
+    "array": [
+      32,
+      32
+    ],
+    "loss_db": 3,
+    "probe_seconds": 0.02,
+    "horizon_seconds": 10,
+    "hold_grid": [
+      0,
+      0.5,
+      1,
+      2,
+      3,
+      5,
+      8,
+      10
+    ],
+    "primary_ages": [
+      2,
+      3,
+      5
+    ],
+    "primary_paid_counts": [
+      6,
+      8,
+      12,
+      24,
+      40
+    ],
+    "primary_h": 0,
+    "mean_delta_overadmit_upper_exclusive_s": 0.02,
+    "report_zero_tolerance": true,
+    "common_lambda_proposed": 9,
+    "lambda_sensitivity": [
+      3,
+      9,
+      18
+    ],
+    "risk_equivalence_band": "must prespecify separately or omit equivalence claim"
+  },
+  "e2": {
+    "arms": [
+      {
+        "id": "MAXAGE",
+        "seeds": [
+          0
+        ],
+        "description": "距上次购置最久"
+      },
+      {
+        "id": "AoI-DQN-fixed",
+        "seeds": [
+          17,
+          29,
+          41
+        ],
+        "description": "冻结 AoI 强基线"
+      },
+      {
+        "id": "VAR",
+        "seeds": [
+          0
+        ],
+        "description": "预期角度误差方差下降最大"
+      },
+      {
+        "id": "EDF-native",
+        "seeds": [
+          0
+        ],
+        "description": "原生最早到期"
+      },
+      {
+        "id": "EDF-EW",
+        "seeds": [
+          0
+        ],
+        "description": "外库和告警的最早到期"
+      },
+      {
+        "id": "EDF-EPW",
+        "seeds": [
+          0
+        ],
+        "description": "新完整模型的最早到期"
+      },
+      {
+        "id": "VALUE-A",
+        "seeds": [
+          0
+        ],
+        "description": "泛化结构相同、共用分支标签的价值模型 A"
+      },
+      {
+        "id": "VALUE-AW",
+        "seeds": [
+          0
+        ],
+        "description": "泛化结构相同、共用分支标签的价值模型 AW"
+      },
+      {
+        "id": "VALUE-E",
+        "seeds": [
+          0
+        ],
+        "description": "泛化结构相同、共用分支标签的价值模型 E"
+      },
+      {
+        "id": "VALUE-EP",
+        "seeds": [
+          0
+        ],
+        "description": "泛化结构相同、共用分支标签的价值模型 EP"
+      },
+      {
+        "id": "VALUE-EW",
+        "seeds": [
+          0
+        ],
+        "description": "泛化结构相同、共用分支标签的价值模型 EW"
+      },
+      {
+        "id": "VALUE-EPW",
+        "seeds": [
+          0
+        ],
+        "description": "泛化结构相同、共用分支标签的价值模型 EPW"
+      },
+      {
+        "id": "VALUE-T-EW",
+        "seeds": [
+          0
+        ],
+        "description": "泛化结构相同、共用分支标签的价值模型 T-EW"
+      },
+      {
+        "id": "VALUE-T-EPW",
+        "seeds": [
+          0
+        ],
+        "description": "泛化结构相同、共用分支标签的价值模型 T-EPW"
+      }
+    ],
+    "trained_labels_worlds_per_cohort": 32,
+    "states_per_training_world": 8,
+    "candidates_per_state": 16,
+    "tail_rule": "EDF-native",
+    "radio_ticks": 24,
+    "horizon_approx_seconds": 4.464,
+    "diagnostic_preselected_states_min_proposed": 64,
+    "endpoint_main_expected": 1536,
+    "unit_noninferiority": "percentage_points",
+    "risk_delta_upper_exclusive_pp": 0.5,
+    "absolute_risk_target_percent": 7
+  },
+  "inference": {
+    "world_paired_bootstrap_resamples": 20000,
+    "confidence": 0.95,
+    "compare_cohorts_by_paired_interaction": true
+  },
+  "run_phases": [
+    "preflight",
+    "smoke",
+    "profile",
+    "bank",
+    "fit",
+    "development",
+    "freeze",
+    "final-smoke",
+    "confirmation-e1",
+    "confirmation-e2",
+    "report"
+  ],
+  "conditional_extensions": [
+    "known_site_and_real_geometry_data",
+    "center_correction_E1C",
+    "center_by_recipient_E2",
+    "next_lap_write_value",
+    "bank_to_32768"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "files": {
+    "E1-worlds.csv": "c77766662f1ad5ce1c132957114f57fa67d488689aa8a991cbed1bfe0e22ad4a",
+    "E2-worlds.csv": "e1f5a8080b50d4dced05ffb3d12abeabd04de8f515dea9abd3997bc60e066373",
+    "paired-contrasts.csv": "115cb3cd1f6d279b8f5aa6fc3e0d5c2c81eead2a1c4e30a49a389bffab05608b",
+    "E2-14-methods.csv": "1d3f2d7ec16980f0abe5cbc948f4fc3a3f07cff9593801700d63caf0cf246b0d",
+    "E1-hold-risk.pdf": "810d03ada4475a8c9477a920704d95c4ccdd8f6cbbd90bcb3df0412defa337e5",
+    "E2-goodput-risk.pdf": "90172c44d288dd043aab9cd33602938c377682d4e75b96e51c5d89918ba85d21",
+    "participation.csv": "230847392a1defba643637effe8d7fb2957e54f997f4719eb843629bafa22104",
+    "warning-matched.csv": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+    "native-calibration.csv": "902358b9385b11b0d0322b6f6811873cc3a9e024a580559fc7dc970e82c4606e",
+    "fusion-ablation.csv": "e5dfef27fa0d722a8b7eb0a12d1f070281d8235b2240455eff21f27ea06b2a7f",
+    "representation-ablation.csv": "1a34204c05339fe3b0ece6dcf1052e45c01a4a4fa67a0672213ccf8f6ba4e3f9",
+    "risk-transfer.csv": "f3e49a39b1f58530db648ea1244c488633037ac3e67dde3dcf9cfdd9b45ab6dc",
+    "episode-resources.csv": "5bc28c36d8950b16026dc8cced29a619960a07f709ac150027873f21b9a75307"
+  },
+  "worlds": 96,
+  "main_endpoints": 1536,
+  "extra": 384
+}

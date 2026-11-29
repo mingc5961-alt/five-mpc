@@ -1,0 +1,132 @@
+{
+  "seed": 780000,
+  "cohorts": {
+    "R16": {
+      "groups": [
+        "stable_path_global_speed",
+        "stable_path_stable_tempo",
+        "stable_path_segment_speed_stops",
+        "stable_path_global_speed",
+        "stable_path_segment_speed",
+        "stable_path_global_speed",
+        "local_deviation_rejoin",
+        "stable_path_stable_tempo",
+        "stable_path_segment_speed_stops",
+        "stable_path_segment_speed",
+        "stable_path_segment_speed",
+        "stable_path_segment_speed_stops",
+        "stable_path_segment_speed_stops",
+        "local_deviation_rejoin",
+        "stable_path_global_speed",
+        "stable_path_segment_speed"
+      ],
+      "shared": [
+        7,
+        0,
+        3,
+        4,
+        10,
+        2,
+        11,
+        6
+      ],
+      "wind": "6703a10fa36078b0f3eb1098162c0ed0b80ff272984857368b7ca48d26d4f637",
+      "noise": "a5e0c1bf548cb3afa449b554d54de7f933b8b67e5951a808b8ac932b4f049f8b",
+      "shadow": "ea4123f37358edf41f4c6a2645d23359954117cf9f3fba39a62d733ca2f06466",
+      "common_tracks": [
+        "752e16512c8b68c7c42d196a2c19748430039431f48161df911c6064ac0224e8",
+        "de7d1eb0dd6a056b86965927212b7d7bd20debf9d8a25608a92a778093bfdfff",
+        "1a6d4a969d4ce81f4ffb3007c91a0d51381119cec2a3f87e5a0c0d7182651c3a",
+        "57750850dc37dcb44db8076dbf2cfce19db62be484f1e0b0833b4e7ea86077f9",
+        "1528ad8adc23a69fd007e94faf8136fe27cdef851d5f5a6d5617dcd44bd6deb1",
+        "74f9a8ddb7c5de53dff8a81f1a0a808c869e9714688d205d5d9868551dddbac9",
+        "976d3d70b57c9b7994674410d78bd5cc18dfa4bc813b8ebd5fed4b4a6db8a449",
+        "b51a90b98e53180340e03c95e896e52cf535b45310f41b15c5a505e3732f24c8"
+      ],
+      "physics": "209d60fe4595f2fd0fa54d8b8b9e89e3c68fdb77778000d706371d948cf018df",
+      "family": [
+        "afe16e851adaa33ee36daba44e6c8b094c0f0105f545a32fa72bcead27072b4c",
+        "df7c8642d79b20099ecca75b0077b28301280c8ed467e441e32ce773f84c09ba",
+        "07003bbfa20370a0125d714b805d764dfc9c1a2be3374c4ff382583374e37e6b",
+        "0506ba70d86034720f465937c284a4ded89331d9e7145fe429eaa3e14f69f5e2",
+        "8bcb37ccef212143c53c3b397e328a90540f164fa95f2266473b2fa2efa205f1",
+        "ad6627c91c03d2e4cab26685407ae4ef604512072a359a26ff6a60dc8401f16f",
+        "72c9f2446e3d2590ec1363fa6188d389670b98a06c083c53086447d82eecb93b",
+        "359fe2976b08d948a8de6a1996fe7516933a69636a31285a6ca801da86c95903",
+        "033b79a91cc804887e8b726bb014dbb556cfd48f9d555b538fe0fd4b8b37f80c",
+        "55baf68810ef76e9886777d34b08bbf1f8346ff139ee53e1eb5b9630d295b12c",
+        "ea21263eead19c5577899a2c07c9b2be5167025d795fc3a62e75dbd536f192ec",
+        "d2c28d0a8c5c5b121c9dda6a3b4e2bdd97b7627030f3948e9022beb47e7f45fe",
+        "fab6ed2d485f6deb860b65dc31c446d2a910405adb6e2ca676812c7dfdd8be4b",
+        "a90512c39567bbf925e48bed60d04047423563359c567f6b42212091d8704f11",
+        "ec4a8e0f7b6fb5a0c2ce0954b295c67ac5fb75f8aedeac8bce44b8b5c83e82c4",
+        "7975e9fde02334879dd1947752a7e68fc59132dd26999e743b00636e709e976e"
+      ],
+      "init": "9fba204204f9b136b5c9b3b6329372849a1b7c8e810943485badd14b71c9a07c"
+    },
+    "M8": {
+      "groups": [
+        "stable_path_global_speed",
+        "no_reusable_path",
+        "stable_path_segment_speed_stops",
+        "stable_path_global_speed",
+        "stable_path_segment_speed",
+        "no_reusable_path",
+        "local_deviation_rejoin",
+        "stable_path_stable_tempo",
+        "no_reusable_path",
+        "no_reusable_path",
+        "stable_path_segment_speed",
+        "stable_path_segment_speed_stops",
+        "no_reusable_path",
+        "no_reusable_path",
+        "no_reusable_path",
+        "no_reusable_path"
+      ],
+      "shared": [
+        7,
+        0,
+        3,
+        4,
+        10,
+        2,
+        11,
+        6
+      ],
+      "wind": "6703a10fa36078b0f3eb1098162c0ed0b80ff272984857368b7ca48d26d4f637",
+      "noise": "a5e0c1bf548cb3afa449b554d54de7f933b8b67e5951a808b8ac932b4f049f8b",
+      "shadow": "ea4123f37358edf41f4c6a2645d23359954117cf9f3fba39a62d733ca2f06466",
+      "common_tracks": [
+        "752e16512c8b68c7c42d196a2c19748430039431f48161df911c6064ac0224e8",
+        "de7d1eb0dd6a056b86965927212b7d7bd20debf9d8a25608a92a778093bfdfff",
+        "1a6d4a969d4ce81f4ffb3007c91a0d51381119cec2a3f87e5a0c0d7182651c3a",
+        "57750850dc37dcb44db8076dbf2cfce19db62be484f1e0b0833b4e7ea86077f9",
+        "1528ad8adc23a69fd007e94faf8136fe27cdef851d5f5a6d5617dcd44bd6deb1",
+        "74f9a8ddb7c5de53dff8a81f1a0a808c869e9714688d205d5d9868551dddbac9",
+        "976d3d70b57c9b7994674410d78bd5cc18dfa4bc813b8ebd5fed4b4a6db8a449",
+        "b51a90b98e53180340e03c95e896e52cf535b45310f41b15c5a505e3732f24c8"
+      ],
+      "physics": "210f28abcf7b1c538d3ddbfe8ed503e9129355e9f34a575401ff59d650735a7a",
+      "family": [
+        "afe16e851adaa33ee36daba44e6c8b094c0f0105f545a32fa72bcead27072b4c",
+        "df7c8642d79b20099ecca75b0077b28301280c8ed467e441e32ce773f84c09ba",
+        "07003bbfa20370a0125d714b805d764dfc9c1a2be3374c4ff382583374e37e6b",
+        "0506ba70d86034720f465937c284a4ded89331d9e7145fe429eaa3e14f69f5e2",
+        "8bcb37ccef212143c53c3b397e328a90540f164fa95f2266473b2fa2efa205f1",
+        "ad6627c91c03d2e4cab26685407ae4ef604512072a359a26ff6a60dc8401f16f",
+        "72c9f2446e3d2590ec1363fa6188d389670b98a06c083c53086447d82eecb93b",
+        "359fe2976b08d948a8de6a1996fe7516933a69636a31285a6ca801da86c95903",
+        "033b79a91cc804887e8b726bb014dbb556cfd48f9d555b538fe0fd4b8b37f80c",
+        "55baf68810ef76e9886777d34b08bbf1f8346ff139ee53e1eb5b9630d295b12c",
+        "ea21263eead19c5577899a2c07c9b2be5167025d795fc3a62e75dbd536f192ec",
+        "d2c28d0a8c5c5b121c9dda6a3b4e2bdd97b7627030f3948e9022beb47e7f45fe",
+        "fab6ed2d485f6deb860b65dc31c446d2a910405adb6e2ca676812c7dfdd8be4b",
+        "a90512c39567bbf925e48bed60d04047423563359c567f6b42212091d8704f11",
+        "ec4a8e0f7b6fb5a0c2ce0954b295c67ac5fb75f8aedeac8bce44b8b5c83e82c4",
+        "7975e9fde02334879dd1947752a7e68fc59132dd26999e743b00636e709e976e"
+      ],
+      "init": "9fba204204f9b136b5c9b3b6329372849a1b7c8e810943485badd14b71c9a07c"
+    }
+  },
+  "passed": true
+}

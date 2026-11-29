@@ -1,0 +1,9 @@
+{
+  "workers": 48,
+  "forwards": 1654,
+  "wall_s": 77.93903198699991,
+  "child_cpu_s": 3556.2079950000007,
+  "mean_worker_cores": 45.6280749752341,
+  "setup_s": 27.789134255996032,
+  "child_max_rss_KiB": 989824
+}

@@ -1,0 +1,17 @@
+{
+  "same_events": true,
+  "same_result": true,
+  "paid": 849,
+  "DQN": [
+    17,
+    29,
+    41
+  ],
+  "ledger": [
+    2.631899999998903,
+    1.8269000000492366,
+    161.78909999993544,
+    13.752099999994776
+  ],
+  "atomic_actions_sha": "51cae941bd1759fcfa3d7fb09852d12f10db2ad28cfc50891e8b2ca77c68c4b7"
+}
