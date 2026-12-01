@@ -1,0 +1,441 @@
+{
+  "mission_seconds": 180,
+  "seed_pairs": [
+    24,
+    25,
+    26,
+    27
+  ],
+  "strides_per_aircraft": [
+    1,
+    2,
+    4
+  ],
+  "observation_cost_s": 0.0031,
+  "forecast_horizon_s": 10,
+  "truth_probe_s": 0.02,
+  "calendar_step_s": 0.2,
+  "calendar_first_s": 0.1,
+  "calendar_last_s": 179.9,
+  "calendar_points_per_aircraft": 900,
+  "retirement_threshold_db": 3,
+  "backbone": "Amazon Chronos-2",
+  "raw_sha256": "ddcda3c7508bf2528087723e98a20707cc04b7f370ae275a9fd88078ddba4f42",
+  "tuned_sha256": "5fc8b09a9200b92e3a084602ce64a48ab50c77909b53d406982d6c2f2a5cd424",
+  "retained_forecast_grid_s": 0.5,
+  "first_prefix_check_absolute_tolerance_m": 0.0001,
+  "field_source": "original AMOVFLY telemetry CSV",
+  "sim_source": "verified paid.pkl and evaluation.pkl",
+  "units": [
+    {
+      "domain": "field",
+      "unit": "UavG_P0A10VarS4_1",
+      "source_sha256": "509ed162dc976d4638a010e875bed89fdf36793f42846c30b19ad16436ae964a",
+      "paid": 49
+    },
+    {
+      "domain": "field",
+      "unit": "UavG_P0A10VarS4_3",
+      "source_sha256": "4ba6a1c9c18394cc513cf9d8f7adadbaea1125c9f6acc63142ce07a23cf45ce1",
+      "paid": 49
+    },
+    {
+      "domain": "field",
+      "unit": "UavG_P0A20VarS8_2",
+      "source_sha256": "df5f7059b759b78e2ba75c65ed4b735ab415c344073c9848857494428af5d560",
+      "paid": 49
+    },
+    {
+      "domain": "field",
+      "unit": "UavG_P0A40VarS2_1",
+      "source_sha256": "813a7a45248c350902a5bbff4335eeade0e4edb65965c884de0d8637c7026491",
+      "paid": 49
+    },
+    {
+      "domain": "field",
+      "unit": "UavG_P0A40VarS6_1",
+      "source_sha256": "372086f12e497d25c13359cc8a5e7caf3babe2116fa1c0a540687cc876b11b3f",
+      "paid": 49
+    },
+    {
+      "domain": "field",
+      "unit": "UavG_P0A40VarS6_2",
+      "source_sha256": "22c0fcea1fe698f5578816891dd243425f960c52564e7803bdafa76bd44d1d25",
+      "paid": 49
+    },
+    {
+      "domain": "field",
+      "unit": "UavG_P0A40VarS8_2",
+      "source_sha256": "25e489788822088b5e098745074e3cb24dd5f9123a7ac4fac6ae1d86baca5fcc",
+      "paid": 49
+    },
+    {
+      "domain": "field",
+      "unit": "UavG_P200A10VarS6_1",
+      "source_sha256": "8e32f616a8d730196b5e0b288f4e2675a7d71735c4ab3eafd9f97fe1ed64b914",
+      "paid": 49
+    },
+    {
+      "domain": "field",
+      "unit": "UavG_P200A10VarS6_2",
+      "source_sha256": "5ab76512459ebf6d16f14fee92610a8e5a19fb950cbd3850fcfe7cf51d8f555b",
+      "paid": 49
+    },
+    {
+      "domain": "field",
+      "unit": "UavG_P200A10VarS8_3",
+      "source_sha256": "5e0196cc7e5e5dd3ea5c47bbbd7c0852aceb02dd24529b0f91ea4ba1f5012bf1",
+      "paid": 49
+    },
+    {
+      "domain": "field",
+      "unit": "UavG_P200A40VarS2_1",
+      "source_sha256": "36249ceca86fed402083d242c232788506fc65872ba410a9cb897771ea5706f8",
+      "paid": 49
+    },
+    {
+      "domain": "field",
+      "unit": "UavG_P0A40VarS2_3",
+      "source_sha256": "b41f92491f636e32fd15b69e621fd0fc51cdbd7c6deda79a2d5520363efa7691",
+      "paid": 49
+    },
+    {
+      "domain": "field",
+      "unit": "UavR_P0A10VarS8_1",
+      "source_sha256": "a845e8f9e604ab773bd81cf65238e285bca4ca4eb71cd00a510018bd463ea6e7",
+      "paid": 49
+    },
+    {
+      "domain": "field",
+      "unit": "UavR_P0A30VarS8_1",
+      "source_sha256": "356d6f1534a6a7dad6d7258b67d3de768b57a1ab63d31dd4816d70d57804c15c",
+      "paid": 49
+    },
+    {
+      "domain": "field",
+      "unit": "UavR_P0A40VarS8_1",
+      "source_sha256": "458a5c8f73a09aa919c87b82dbf2f13b12feefe995d3c25f970155accf15f9ae",
+      "paid": 49
+    },
+    {
+      "domain": "field",
+      "unit": "UavR_P200A40VarS2_1",
+      "source_sha256": "0e5d49a61e2f49e78261fc0301f0406a0031eb75911fb3db7ba420508c30a40e",
+      "paid": 49
+    },
+    {
+      "domain": "field",
+      "unit": "UavR_P200A40VarS2_2",
+      "source_sha256": "a502d0fa74cbc5bf4c895c86b225649a8ffd46a0c815a44392c4534c5aa6424e",
+      "paid": 49
+    },
+    {
+      "domain": "field",
+      "unit": "UavR_P200A40VarS2_3",
+      "source_sha256": "7da144e7b91b2b478e8549a8a5c1dde1e02729ed2335f8d848a6080ecacfdcf9",
+      "paid": 49
+    },
+    {
+      "domain": "field",
+      "unit": "UavR_P200A40VarS4_1",
+      "source_sha256": "1325eb76ec310d1ff1b8429c8c70edf2971fe67352ca4e2e9cdd3db82e27d67c",
+      "paid": 49
+    },
+    {
+      "domain": "field",
+      "unit": "UavR_P200A40VarS4_3",
+      "source_sha256": "1e271a81fc7394c8e6cde0aba6e0788f3ce70f8a188a470eef26a57294955311",
+      "paid": 49
+    },
+    {
+      "domain": "field",
+      "unit": "UavR_P200A40VarS6_2",
+      "source_sha256": "a7064622e83be54c57ca1086c93c627e46cc731fb5948ae30affefdd95126c3f",
+      "paid": 49
+    },
+    {
+      "domain": "field",
+      "unit": "UavR_P200A40VarS8_1",
+      "source_sha256": "e81b34d55915752204c1b44e7521dd8476e68c346cfd56098f6830cd0aad688f",
+      "paid": 49
+    },
+    {
+      "domain": "field",
+      "unit": "UavR_P400A20VarS8_1",
+      "source_sha256": "248f505e64f5f5efb85063daa368d1577441d70a5238556c408da979f8d33b95",
+      "paid": 49
+    },
+    {
+      "domain": "field",
+      "unit": "UavY_P0A10VarS2_2",
+      "source_sha256": "c5b0b4d9b4f1b87c59eb25d327d1c163ea553ff7377177d875cf21949b1145f0",
+      "paid": 49
+    },
+    {
+      "domain": "field",
+      "unit": "UavY_P0A10VarS2_3",
+      "source_sha256": "96a6219a6f0838dea158b6d25fa88384686a202e3573bc39849654c93716979d",
+      "paid": 49
+    },
+    {
+      "domain": "field",
+      "unit": "UavY_P0A10VarS4_1",
+      "source_sha256": "dbce478f2a88c9d706a3f830c5bb2fc95fe439dc4b6d5649bcbb8883b6297ffd",
+      "paid": 49
+    },
+    {
+      "domain": "field",
+      "unit": "UavY_P0A10VarS4_2",
+      "source_sha256": "fb665c5d60f430631124d22657d53400bfb4a442cfad62b1365367b18a4d1a91",
+      "paid": 49
+    },
+    {
+      "domain": "field",
+      "unit": "UavY_P0A10VarS4_3",
+      "source_sha256": "2b24684a554511bfc39a3edf3c6be874d43df82c5d038a47ecbf523c330ec4e7",
+      "paid": 49
+    },
+    {
+      "domain": "field",
+      "unit": "UavY_P0A10VarS6_1",
+      "source_sha256": "6f44f400d715518cb63b10001728e96fb3aca4d84fdd498d6338b78871f8a172",
+      "paid": 49
+    },
+    {
+      "domain": "field",
+      "unit": "UavY_P0A10VarS8_1",
+      "source_sha256": "7012094d201cfa8032727433f7e7d870ef5418fa6d34bab50bd4d3ae982060b2",
+      "paid": 49
+    },
+    {
+      "domain": "field",
+      "unit": "UavY_P0A10VarS8_3",
+      "source_sha256": "a98869df810a1984c40000f9ded2bffb8706066aa4e9d2ca56b1bceb0cbbeb9a",
+      "paid": 49
+    },
+    {
+      "domain": "field",
+      "unit": "UavY_P0A20VarS8_1",
+      "source_sha256": "4c1e29a56eee9f0680dbbd78ce388715686e610a5fdef9075ace639e691cc026",
+      "paid": 49
+    },
+    {
+      "domain": "field",
+      "unit": "UavY_P0A20VarS8_2",
+      "source_sha256": "df1f2a65ff50cd56c4f306f49ff0a190ddeb84653bb997488456175af401aa95",
+      "paid": 49
+    },
+    {
+      "domain": "field",
+      "unit": "UavY_P0A20VarS8_3",
+      "source_sha256": "2ca9765ee55563fe445f462e59203663a31fad7ff9813ab2fe194b45bb9da690",
+      "paid": 49
+    },
+    {
+      "domain": "field",
+      "unit": "UavY_P0A40VarS2_1",
+      "source_sha256": "453c8ea9b18f2fa8d4dcc19e29e83960db3ddf596321575f9e19734402726630",
+      "paid": 49
+    },
+    {
+      "domain": "field",
+      "unit": "UavY_P0A40VarS2_2",
+      "source_sha256": "f6b229d667c8ebf8472e70ad640c341a632871dc94e27ad66a9556dea465a7ac",
+      "paid": 49
+    },
+    {
+      "domain": "field",
+      "unit": "UavY_P0A40VarS2_3",
+      "source_sha256": "404959c9907d7414b757e39e56c65c8fbd96e679a4acc1283a043f37d2e22a6c",
+      "paid": 49
+    },
+    {
+      "domain": "field",
+      "unit": "UavY_P0A40VarS4_2",
+      "source_sha256": "0143917dd2e865e8e0d1812d469f02eec8a87f7627f0308656398a2f3e79a388",
+      "paid": 49
+    },
+    {
+      "domain": "field",
+      "unit": "UavY_P0A40VarS4_3",
+      "source_sha256": "fa5c022cee3e072c0acc0fede50f436209cfa82b18cb78b35448d924c11c24ea",
+      "paid": 49
+    },
+    {
+      "domain": "field",
+      "unit": "UavY_P0A40VarS8_3",
+      "source_sha256": "b0a91b37409530e4883388fb2c74deecdaea0cf4a1c682cf3e8188f7aca2da66",
+      "paid": 49
+    },
+    {
+      "domain": "field",
+      "unit": "UavY_P200A10VarS2_1",
+      "source_sha256": "7638ac7c35d8a177a437ca372162b4a667705604164c1f0df60eb2a88bd1d546",
+      "paid": 49
+    },
+    {
+      "domain": "field",
+      "unit": "UavY_P200A10VarS8_3",
+      "source_sha256": "c877d8060b824c85795314a55ac94065fa9c9b142af7c94a15aa6ca86c4617d2",
+      "paid": 49
+    },
+    {
+      "domain": "field",
+      "unit": "UavY_P200A20VarS2_1",
+      "source_sha256": "4b7395c92cf5fb17cfa6d250df92f5f2cf0f178bbabe889f5d52a2a0df36c592",
+      "paid": 49
+    },
+    {
+      "domain": "field",
+      "unit": "UavY_P200A20VarS2_3",
+      "source_sha256": "696603dd4a1e1969436a81d4b444e830282a429ad78a04d6a984b240dfb7565d",
+      "paid": 49
+    },
+    {
+      "domain": "field",
+      "unit": "UavY_P200A20VarS4_2",
+      "source_sha256": "b81590b4c3f9b146060f69413b216972ef35a500db51da84cbb278c45c8aa079",
+      "paid": 49
+    },
+    {
+      "domain": "field",
+      "unit": "UavY_P200A20VarS6_1",
+      "source_sha256": "5422afec50518ebc7815f512d0faf07d168d9abd8727f2544c8b35292b720a22",
+      "paid": 49
+    },
+    {
+      "domain": "field",
+      "unit": "UavY_P200A20VarS6_2",
+      "source_sha256": "d767eddc088fa2eb24b1849b39faf923d74de261b9dc9e1549ce9dc87e57a87c",
+      "paid": 49
+    },
+    {
+      "domain": "field",
+      "unit": "UavY_P200A20VarS6_3",
+      "source_sha256": "00aef7e445a1b85bdfd05a55645dec5e393e294488bb5023111a6c45f00e2a5e",
+      "paid": 49
+    },
+    {
+      "domain": "field",
+      "unit": "UavY_P200A20VarS8_1",
+      "source_sha256": "e37e9e22eeaa5ba81e860f215979070458d58d6419ed92461d56f9a5a256f506",
+      "paid": 49
+    },
+    {
+      "domain": "field",
+      "unit": "UavY_P200A20VarS8_2",
+      "source_sha256": "ca9c5f408926bd90fdf293740cdd95dbd251c70ea34d30528eb62203ee407a55",
+      "paid": 49
+    },
+    {
+      "domain": "field",
+      "unit": "UavY_P200A20VarS8_3",
+      "source_sha256": "0ca4ff87459d3bc0ca11610eb7f18a4cd935c959054a757c7ef0399b5c1d4ff6",
+      "paid": 49
+    },
+    {
+      "domain": "field",
+      "unit": "UavY_P200A40VarS2_1",
+      "source_sha256": "18fda01e3d0d9053d8a777fcc58dcf137d1810a18ba6158782a7aab059bd83e7",
+      "paid": 49
+    },
+    {
+      "domain": "field",
+      "unit": "UavY_P200A40VarS2_2",
+      "source_sha256": "a90b74a25f3205270282795def82e93eb4b3143b436ca4de01ed60305ca97718",
+      "paid": 49
+    },
+    {
+      "domain": "field",
+      "unit": "UavY_P200A40VarS2_3",
+      "source_sha256": "31faeb7b7607900ab6c735c64c713c7704a302fbd3021c4186006e3704b989ee",
+      "paid": 49
+    },
+    {
+      "domain": "field",
+      "unit": "UavY_P200A40VarS4_1",
+      "source_sha256": "177d4c833630fa9ee1ce636313289926b22fe91a3442275377eb53e68e651cbe",
+      "paid": 49
+    },
+    {
+      "domain": "field",
+      "unit": "UavY_P200A40VarS6_1",
+      "source_sha256": "841d6b368e33a349ba65c6c1dbe00dbc2df7a9f0fc89e1d91cbdbcd98f328862",
+      "paid": 49
+    },
+    {
+      "domain": "field",
+      "unit": "UavY_P200A40VarS6_3",
+      "source_sha256": "660d21a181e87ee303db74120accf014b7d2612579e692da3da133699effe16f",
+      "paid": 49
+    },
+    {
+      "domain": "field",
+      "unit": "UavY_P200A40VarS8_2",
+      "source_sha256": "0284d0b3e5ec6a9e69f8813e0301b1bc54d2e23efbfcfe944f80cfd4715997dd",
+      "paid": 49
+    },
+    {
+      "domain": "field",
+      "unit": "UavY_P200A40VarS8_4",
+      "source_sha256": "62423f6c12481646828cb3bfced0174147fa5e8caa25e45ed985ed7486d04493",
+      "paid": 49
+    },
+    {
+      "domain": "R16",
+      "unit": "24-R16",
+      "source_sha256": "71f5c382cf9468b6925ef419772fe058fccf3025f0ecc433bb8cc8708e08380f",
+      "evaluation_sha256": "5d0030e3c8081a366ccea4c06a42c17e8841029eea12b84190bb19253c2b8c73",
+      "paid": 802
+    },
+    {
+      "domain": "M8",
+      "unit": "24-M8",
+      "source_sha256": "1bdb4c56fde70fa8a772440357ac91869b70eed68d90c7ca587d7f5b7161606b",
+      "evaluation_sha256": "ce6a8e26a2696d392f6cdf6e1d799aff889a5f429b69e82b3237e6c04b11afa9",
+      "paid": 802
+    },
+    {
+      "domain": "R16",
+      "unit": "25-R16",
+      "source_sha256": "0bc8efc648d1bdafa82bbc598f2454bf9c8e6ba3277a71e4096df18e883e32a3",
+      "evaluation_sha256": "b7812e1cd95c86f95bd4c85efa179363a017f31bbcd88be16e1ee42cb77ab4e1",
+      "paid": 809
+    },
+    {
+      "domain": "M8",
+      "unit": "25-M8",
+      "source_sha256": "19ffc275a80ebde64f550f161d6a9c83cd42cdd9277164d8ba98513251393316",
+      "evaluation_sha256": "b1dfbf2a9d0f26355ca9b1222f3d5b6ab43f6614b5fd1bc1d9327d78236d3b5e",
+      "paid": 809
+    },
+    {
+      "domain": "R16",
+      "unit": "26-R16",
+      "source_sha256": "7f8e84a3b1d3441e378fc8c536dabc59b45063d7b4bd65e39c7f039757321608",
+      "evaluation_sha256": "275f8f82901d37346495f164641be102d7ad3a69de271c0ccb0d0a39c240e7fe",
+      "paid": 803
+    },
+    {
+      "domain": "M8",
+      "unit": "26-M8",
+      "source_sha256": "d06b11d7fa9d7ca0001007e570b88ed3611d5d18af870552749c973a2b2b9d5c",
+      "evaluation_sha256": "9094813d49c1bca1237486aeb4ed3114cdb1c591f3aa9eb470cf2013d3e83d22",
+      "paid": 803
+    },
+    {
+      "domain": "R16",
+      "unit": "27-R16",
+      "source_sha256": "69f90c3ba7f10d7042ee72655896af6fb15d6fbfb01c10d467377562a1e192d7",
+      "evaluation_sha256": "9b44e1a9c114590e1ba1c36a0942391534e7326a2ff748dca9f88ac2a3ca1d89",
+      "paid": 803
+    },
+    {
+      "domain": "M8",
+      "unit": "27-M8",
+      "source_sha256": "2acd993f7679e2e5be3e56425e753262ed8a1a3e531900c6553bdc8f2213adb6",
+      "evaluation_sha256": "a45051417fd0374326e38c968b4476a68e4ce782fb6a8670caf443d29b19b1c1",
+      "paid": 803
+    }
+  ]
+}

@@ -1,5 +1,7 @@
 # RouteClock / FIVE-MPC 实验与结果
 
+**[2026-12-01 · 双窗口路线记忆、7 秒反馈和波束时限](editions/chronos-dual-feedback7-20261201/)** · [系统与机制](editions/chronos-dual-feedback7-20261201/SYSTEM.md) · [最新版四头对照](editions/chronos-dual-feedback7-20261201/results/current/) · [完整历史消融与全指标](editions/chronos-dual-feedback7-20261201/results/legacy/)
+
 **[2026-11-29 · Chronos 双路径 CPU 实验](editions/chronos-route-credit-cpu-20261129/)** · [最终主表](editions/chronos-route-credit-cpu-20261129/report/E2-14-methods.csv) · [模型权重与逐场结果分包](https://github.com/mingc5961-alt/five-mpc/releases/tag/chronos-route-credit-cpu-20261129)
 
 **[Chronos-849 路线记忆与同费调度确认实验（2026-11-28）](editions/chronos-route-849-20261128/)** · 48 个新物理世界，1,296 次正式闭环。[实验报告](editions/chronos-route-849-20261128/REPORT.md) · [逐世界数据](editions/chronos-route-849-20261128/world_scores.csv) · [原始账本与回执下载](https://github.com/mingc5961-alt/five-mpc/releases/tag/chronos-route-849-20261128)
